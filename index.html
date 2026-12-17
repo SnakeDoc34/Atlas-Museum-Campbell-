@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#101922">
+  <meta name="description" content="A museum detective adventure for Rivendell Primary C.">
+  <title>Atlas After Hours · Museum Detective</title>
+  <link rel="stylesheet" href="style.css?v=humanities-mastery">
+  <script src="states.js" defer></script>
+  <script src="cases.js?v=humanities-checked" defer></script>
+  <script src="report.js?v=humanities-mastery" defer></script>
+  <script src="game.js?v=github-pages" defer></script>
+  <script src="mastery-progress.js" defer></script>
+  <script src="humanities-exam-bank.js" defer></script>
+  <script src="humanities-exam.js" defer></script>
+  <script src="mastery.js?v=humanities-mastery" defer></script>
+</head>
+<body>
+  <header class="top shell">
+    <button class="brand" data-act="home" type="button" aria-label="Atlas After Hours home"><span aria-hidden="true">✧</span> ATLAS AFTER HOURS</button>
+    <button class="quiet" data-act="field" type="button">Study notebook</button>
+  </header>
+  <style>
+#vaultOpen{display:block;margin:0 auto 12px;padding:13px 18px;max-width:94%;background:#ffda88;color:#17212c;font-weight:800;border:2px solid #bb9042;border-radius:14px}
+#vaultOpen[hidden]{display:none}
+#vault{margin:auto;width:min(94vw,580px);max-height:90dvh;overflow:auto;background:#fff9e9;color:#182b38;border:3px solid #d8ac57;border-radius:18px;padding:clamp(15px,4vw,30px);font-size:18px;line-height:1.45}
+#vault::backdrop{background:#061627df}
+#vault :is(h2,h3,p,strong){color:#172d3c;margin:14px 0}
+#vault button{margin:8px 0}
+#vault .quiet{background:#183044;color:white}
+#vault button[aria-pressed=true]{background:#154951;color:white;outline:3px solid #ce993a}
+#vault button:disabled{opacity:.42}
+</style>
+<div class="shell exam-menu">
+  <button type="button" id="humanitiesExamOpen" aria-haspopup="dialog">
+    <span class="exam-emblem" aria-hidden="true">✦</span>
+    <span><strong>Humanities Mastery Exam</strong><small id="humanitiesExamNote">20 questions · Up to 500 XP</small></span>
+    <span class="exam-arrow" aria-hidden="true">→</span>
+  </button>
+  <button id="vaultOpen" type="button">Mastery Vault</button>
+</div>
+<dialog id="humanitiesExam" aria-labelledby="humanitiesExamTitle"></dialog>
+<dialog id="vault" aria-label="Mastery Vault"></dialog>
+  <main class="shell" id="screen"></main>
+  <footer class="shell footer"><span>Rivendell Primary C</span><span id="save-note">Progress saved locally.</span></footer>
+</body>
+</html>
